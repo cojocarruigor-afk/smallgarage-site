@@ -1,0 +1,16 @@
+# Small Garage
+
+> Service auto în Chișinău (RO/RU). Telefon 068 566 678. Programare pe WhatsApp.
+
+## Servicii
+- [Diagnosticare computerizată](https://smallgarage-auto.md/ro/servicii/diagnosticare/): Citim erorile, verificăm senzorii și îți spunem pe înțeles ce are mașina.
+- [Schimb ulei și filtre](https://smallgarage-auto.md/ro/servicii/schimb-ulei/): Ulei, filtru de ulei, aer și habitaclu. Poți aduce uleiul tău.
+- [Frâne](https://smallgarage-auto.md/ro/servicii/frane/): Plăcuțe, discuri, lichid de frână. Scârțâitul și vibrația au o cauză.
+- [Suspensie și direcție](https://smallgarage-auto.md/ro/servicii/suspensie/): Bătăi pe gropi, volan strâmb, trage într-o parte. Găsim piesa, nu ghicim.
+- [Climatizare](https://smallgarage-auto.md/ro/servicii/climatizare/): Verificăm etanșeitatea, încărcăm freon, curățăm sistemul de miros.
+- [Motor și distribuție](https://smallgarage-auto.md/ro/servicii/motor/): Kit de distribuție, garnituri, scurgeri, motor care merge neuniform.
+- [Electrică auto](https://smallgarage-auto.md/ro/servicii/electrica/): Baterie, alternator, demaror, lumini, fire care fac contact unde nu trebuie.
+
+## Pagini
+- [Contact](https://smallgarage-auto.md/ro/contact/)
+- [Русский](https://smallgarage-auto.md/ru/)

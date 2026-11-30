@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smallgarage-auto.md/sitemap.xml
